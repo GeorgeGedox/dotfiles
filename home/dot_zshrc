@@ -1,8 +1,8 @@
-# Basic configs
-source ~/.dotfiles/configs.zsh
-
 # Load paths
 source ~/.dotfiles/paths.zsh
+
+# Basic configs
+source ~/.dotfiles/configs.zsh
 
 # Load completions
 source ~/.dotfiles/completions.zsh

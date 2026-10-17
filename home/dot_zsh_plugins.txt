@@ -4,9 +4,6 @@ zdharma-continuum/fast-syntax-highlighting
 zsh-users/zsh-autosuggestions
 ptavares/zsh-direnv
 ael-code/zsh-colored-man-pages
-babarot/enhancd
+babarot/enhancd kind:defer
 clarketm/zsh-completions
 so-fancy/diff-so-fancy
-
-#Disabling for now as it leads to an error on init
-#ahmubashshir/zinsults
