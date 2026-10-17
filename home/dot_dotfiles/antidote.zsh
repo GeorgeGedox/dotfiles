@@ -1,5 +1,6 @@
-ANTIDOTE_PATH=$(brew --prefix)/opt/antidote/share/antidote
-if [ -d "$ANTIDOTE_PATH" ]; then
-  source $ANTIDOTE_PATH/antidote.zsh
-  antidote load
+# load antidote
+if [[ -n "$HOMEBREW_PREFIX" ]]; then
+  antidote_path="$HOMEBREW_PREFIX/opt/antidote/share/antidote/antidote.zsh"
+
+  [[ -f "$antidote_path" ]] && source "$antidote_path"
 fi

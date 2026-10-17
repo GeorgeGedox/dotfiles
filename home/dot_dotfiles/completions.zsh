@@ -1,9 +1,14 @@
 # Homebrew completions
-if type brew &>/dev/null
-then
-  FPATH="$(brew --prefix)/share/zsh/site-functions:${FPATH}"
+# completions.zsh
+if [[ -n "$HOMEBREW_PREFIX" ]]; then
+  fpath=("$HOMEBREW_PREFIX/share/zsh/site-functions" $fpath)
 fi
 
-# Other completions
-command -v flux >/dev/null && . <(flux completion zsh)
-command -v chezmoi >/dev/null && . <(chezmoi completion zsh)
+# Chezmoi completions
+if (( $+commands[chezmoi] )); then
+  source <(chezmoi completion zsh)
+fi
+
+# Initialize completions
+autoload -Uz compinit
+compinit
